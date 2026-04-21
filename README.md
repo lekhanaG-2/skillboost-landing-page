@@ -2,6 +2,22 @@
 
 A modern, fully responsive landing page for an online learning platform built with HTML, CSS, and JavaScript.
 
+## 🚀 **Live Demo**
+**Visit the deployed site:** https://lekhanaG-2.github.io/skillboost-landing-page/
+
+Experience the responsive design on your desktop, tablet, or mobile device. The landing page automatically adapts to any screen size!
+
+## 📋 **Project Overview**
+
+This project was created as an internship assignment to demonstrate proficiency in:
+- **Responsive Web Design** - Mobile-first approach with CSS media queries
+- **HTML5 Semantics** - Properly structured content with semantic tags
+- **Modern CSS** - CSS Grid, Flexbox, CSS Variables, and advanced styling
+- **JavaScript Interactivity** - Dynamic hamburger menu, smooth scrolling, animations
+- **Git & Deployment** - Version control and GitHub Pages deployment
+
+**Perfect for showcasing a modern online learning platform with professional design and smooth user experience.**
+
 ## Features
 
 ### 📱 Responsive Design
@@ -45,6 +61,27 @@ Landing Page/
 ├── script.js       # JavaScript interactivity
 └── README.md       # This file
 ```
+
+## 🛠️ **Technology Stack**
+
+| Technology | Purpose |
+|-----------|---------|
+| **HTML5** | Semantic markup and structure |
+| **CSS3** | Responsive design with Grid & Flexbox |
+| **JavaScript** | Interactive features and animations |
+| **GitHub Pages** | Free hosting and deployment |
+| **Git** | Version control |
+
+## 🌐 **Deployment & Hosting**
+
+This project is deployed on **GitHub Pages** for free, making it instantly accessible to anyone with the URL.
+
+**Current Deployment:**
+- Repository: https://github.com/lekhanaG-2/skillboost-landing-page
+- Live Site: https://lekhanaG-2.github.io/skillboost-landing-page/
+- Hosting: GitHub Pages (automatic from main branch)
+
+The site is automatically updated whenever code is pushed to the `main` branch.
 
 ## How to Use
 
